@@ -56,5 +56,6 @@ I simplify complex systems by understanding them deeply enough to rebuild them m
 
 ---
 
-📫 **Connect:** [LinkedIn](your-linkedin) • [Email](your-email)  
+📫 **Connect:** [LinkedIn](www.linkedin.com/in/s34nj0hnson
+) • [Email](seanj@s34nj0hn.dev)  
 📚 **Portfolio:** Check the pinned repos below
