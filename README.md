@@ -1,4 +1,4 @@
-# 👋 Sean - Infrastructure Engineer & Security Practitioner
+# 🤖 Sean - Infrastructure Engineer & Security Practitioner
 
 ## Currently Building
 
