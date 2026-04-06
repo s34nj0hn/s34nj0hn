@@ -43,7 +43,7 @@ VLANs • EdgeRouter X • Traefik • Cloudflare Tunnels • Reverse proxies
 WAF management • CISSP • Defense frameworks • Cloud security architecture
 
 **Cloud Platforms**  
-AWS (Security Specialty in progress) • Azure • GCP
+AWS | AWS Security - Specialty • Azure • GCP
 
 **Automation & IaC**  
 Infrastructure as Code • CI/CD pipelines • Configuration management
